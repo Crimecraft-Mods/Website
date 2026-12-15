@@ -25,4 +25,8 @@ export default defineNuxtConfig({
         storage: 'localStorage', // or 'sessionStorage' or 'cookie'
         storageKey: 'nuxt-color-mode'
     },
+
+    routeRules: {
+        '/members': { appLayout: "member" },
+    }
 })

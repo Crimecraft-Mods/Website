@@ -13,12 +13,16 @@
     body {
         background: rgb(236, 236, 236);
     }
+
+    html {
+        color-scheme: dark;
+    }
 </style>
 
 <script setup lang="ts">
     const route = useRoute();
 
     useHead({
-        titleTemplate: '%s - Crimecraft'
+        titleTemplate: '%s - Crimecraft Official'
     });
 </script>
